@@ -1,0 +1,30 @@
+Neck Slot adds a [b]Neck[/b] slot to the hotbar for masks and helmets. Hang a welder mask, half mask respirator, gas mask or helmet on your neck, and put it on or take it off with one key.
+
+[b]The slot is always there, like the back slot, with nothing extra to wear.[/b]
+
+[h2]Features[/h2]
+[list]
+[*][b]Hang it:[/b] right-click a mask or helmet and choose [b]Attach > Neck[/b], or right-click the Neck slot.
+[*][b]One key:[/b] press the slot's hotbar key to put the hung item on. Press it again to take it off; it goes back on your neck.
+[*][b]Swap:[/b] if putting it on pushes off another mask or helmet (a welder mask over a half mask respirator, for example), that one hangs on your neck instead. Press again to swap back.
+[*][b]Items:[/b] everything worn in the mask, mask-and-eyes, full mask and full hat locations, plus hats whose item ID contains "Helmet" (bicycle, crash and riot helmets, and more).
+[/list]
+
+[h2]Limits[/h2]
+[list]
+[*]The hung item is not drawn on the character; the slot icon shows it.
+[*]Hats whose item ID does not contain "Helmet" can't be hung, for example the Military Helmet (Hat_Army).
+[*]Items another mod already made attachable (gas masks on the belt, for example) are left to that mod.
+[*]Tested in single player. Not tested in multiplayer yet.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Lua only. No vanilla files are replaced.
+[*]Safe to add to an existing save. When removed, the Neck slot disappears and a hung item stays in your inventory.
+[*]In multiplayer, the mod must be on the server and every client.
+[/list]
+
+Source: https://github.com/TalkingHand/NeckSlot
+
+[url=https://ko-fi.com/talkinghands2285][img]https://raw.githubusercontent.com/TalkingHand/NeckSlot/main/art/kofi_button.png[/img][/url]
