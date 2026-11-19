@@ -1,5 +1,5 @@
 # NeckSlot: vanilla dependencies (format: _guide/README.md "9. 게임 업데이트 대응")
-# checked: 42.21.0 (pzt run 2026-11-02, 33 PASS; tools/mptest.sh 2026-11-03, 101 PASS)
+# checked: 42.22.2 (pzt 2026-11-10 combined client, 33 PASS)
 #
 # Mod files (Contents/mods/NeckSlot/42/media/lua): IT = shared/NeckSlot_Items.lua,
 # HB = client/NeckSlot_Hotbar.lua, AL = shared/NPCs/NeckSlot_AttachedLocations.lua. Vanilla paths are relative to media/lua.
