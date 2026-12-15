@@ -1,6 +1,6 @@
 version=1
 id=3829684092
-title=[42.22.2] Neck Slot
+title=[42.23.0] Neck Slot
 description=Neck Slot adds a [b]Neck[/b] slot to the hotbar for masks and helmets. Hang a welder mask, half mask respirator, gas mask or helmet on your neck, and put it on or take it off with one key.
 description=
 description=[b]The slot is always there, like the back slot, with nothing extra to wear.[/b]
